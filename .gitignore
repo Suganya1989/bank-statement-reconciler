@@ -1,0 +1,27 @@
+# ── Secrets ────────────────────────────────────────────────────────────────
+.env
+credentials.json
+token.json
+*_token.json
+
+# ── Reports & downloads (generated files) ──────────────────────────────────
+reports/
+attachments/
+*.xlsx
+*.pdf
+*_transactions_cache.json
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
